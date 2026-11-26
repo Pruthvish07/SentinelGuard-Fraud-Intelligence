@@ -1,0 +1,182 @@
+{
+  "test_samples": 10000,
+  "test_frauds": 17,
+  "baseline_random_forest": {
+    "pr_auc": 1.0,
+    "roc_auc": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "fpr": 0.0,
+    "confusion_matrix": {
+      "tn": 9983,
+      "fp": 0,
+      "fn": 0,
+      "tp": 17
+    }
+  },
+  "sentinelguard_ensemble": {
+    "pr_auc": 1.0,
+    "roc_auc": 1.0,
+    "optimal_threshold": 0.01,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "fpr": 0.0,
+    "confusion_matrix": {
+      "tn": 9983,
+      "fp": 0,
+      "fn": 0,
+      "tp": 17
+    }
+  },
+  "mandatory_kpis": {
+    "kpi_recall": {
+      "target": "> 80.0%",
+      "achieved": "100.00%",
+      "passed": true
+    },
+    "kpi_fpr": {
+      "target": "< 5.0%",
+      "achieved": "0.00%",
+      "passed": true
+    },
+    "kpi_latency": {
+      "target": "< 100.0 ms",
+      "achieved": "36.37 ms (p95)",
+      "passed": true
+    },
+    "all_kpis_satisfied": true
+  },
+  "unsupervised_anomaly_diagnostics": {
+    "autoencoder_legitimate_mean_mse": 0.4355,
+    "autoencoder_fraud_mean_mse": 7.1264,
+    "autoencoder_separation_ratio": 16.36,
+    "isolation_forest_legitimate_mean": 0.405,
+    "isolation_forest_fraud_mean": 0.6729
+  },
+  "latency_benchmark": {
+    "mean_latency_ms": 27.21,
+    "p50_latency_ms": 26.2,
+    "p95_latency_ms": 36.37,
+    "p99_latency_ms": 41.96,
+    "latency_kpi_target_ms": 100.0,
+    "latency_kpi_passed": true
+  },
+  "pr_curve_sample": {
+    "recall": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "precision": [
+      0.0017,
+      0.0059,
+      0.0071,
+      0.0088,
+      0.01,
+      0.0112,
+      0.0127,
+      0.0179,
+      0.0205,
+      0.0247,
+      0.0314,
+      0.0337,
+      0.04,
+      0.0449,
+      0.0506,
+      0.0616,
+      0.0688,
+      0.078,
+      0.0854,
+      0.096,
+      0.1149,
+      0.1318,
+      0.1667,
+      0.2297,
+      0.2881,
+      0.4359,
+      0.8095
+    ]
+  },
+  "roc_curve_sample": {
+    "fpr": [
+      0.0,
+      0.003,
+      0.0068,
+      0.0104,
+      0.0151,
+      0.0175,
+      0.0217,
+      0.025,
+      0.0285,
+      0.0343,
+      0.038,
+      0.0413,
+      0.0488,
+      0.0525,
+      0.0652,
+      0.081,
+      0.0869,
+      0.0964,
+      0.1426,
+      0.1512,
+      0.1692,
+      0.1922,
+      0.2359,
+      0.2547,
+      0.3315
+    ],
+    "tpr": [
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

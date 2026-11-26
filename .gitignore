@@ -14,8 +14,10 @@ models/*.pt
 models/*.pth
 models/*.h5
 models/*.pkl
+models/*.joblib
+.matplotlib/
 
-# Secrets & Environment Variables (API Keys for DocuMind)
+# Secrets & Environment Variables
 .env
 .streamlit/secrets.toml
 

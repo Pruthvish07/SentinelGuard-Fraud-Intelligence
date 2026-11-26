@@ -1,0 +1,1784 @@
+{
+  "optimal_threshold": 0.01,
+  "kpi_compliant_found": true,
+  "kpi_constraints": {
+    "min_recall": 0.8,
+    "max_fpr": 0.05,
+    "max_latency_ms": 100.0
+  },
+  "curve_points": [
+    {
+      "threshold": 0.01,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.015,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.02,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.025,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.03,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.035,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.04,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.045,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.05,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.055,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.06,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.065,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.07,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.075,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.08,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.085,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.09,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.095,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.1,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.105,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.11,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.115,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.12,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.125,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.13,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.135,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.14,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.145,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.15,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.155,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.16,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.165,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.17,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.175,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.18,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.185,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.19,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.195,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.2,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.205,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.21,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.215,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.22,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.225,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.23,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.235,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.24,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.245,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.25,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.255,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.26,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.265,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.27,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.275,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.28,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.285,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.29,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.295,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.3,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.305,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.31,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.315,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.32,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.325,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.33,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.335,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.34,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.345,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.35,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.355,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.36,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.365,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.37,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.375,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.38,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.385,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.39,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.395,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.4,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.405,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.41,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.415,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.42,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.425,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.43,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.435,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.44,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.445,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.45,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.455,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.46,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.465,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.47,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.475,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.48,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.485,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.49,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.495,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.5,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.505,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.51,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.515,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.52,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.525,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.53,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.535,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.54,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.545,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.55,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.555,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.56,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.565,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.57,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.575,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.58,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.585,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.59,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.595,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.6,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.605,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.61,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.615,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.62,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.625,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.63,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.635,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.64,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.645,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.65,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.655,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.66,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.665,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.67,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.675,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.68,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.685,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.69,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.695,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.7,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.705,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.71,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.715,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.72,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.725,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.73,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.735,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.74,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.745,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.75,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.755,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.76,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.765,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.77,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.775,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.78,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.785,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.79,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.795,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.8,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.805,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.81,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.815,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.82,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.825,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.83,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.835,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.84,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.845,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.85,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.855,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.86,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.865,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.87,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.875,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.88,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.885,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.89,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.895,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.9,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.905,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.91,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.915,
+      "recall": 1.0,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.92,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.925,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.93,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.935,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.94,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.945,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.95,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.955,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.96,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.965,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.97,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.975,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.98,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.985,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    },
+    {
+      "threshold": 0.99,
+      "recall": 0.9412,
+      "fpr": 0.0,
+      "precision": 1.0,
+      "f1_score": 0.9697,
+      "net_savings": 4000.0,
+      "kpi_compliant": true
+    }
+  ]
+}

@@ -1647,20 +1647,20 @@
     },
     {
       "threshold": 0.92,
-      "recall": 0.9412,
+      "recall": 1.0,
       "fpr": 0.0,
       "precision": 1.0,
-      "f1_score": 0.9697,
-      "net_savings": 4000.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
       "kpi_compliant": true
     },
     {
       "threshold": 0.925,
-      "recall": 0.9412,
+      "recall": 1.0,
       "fpr": 0.0,
       "precision": 1.0,
-      "f1_score": 0.9697,
-      "net_savings": 4000.0,
+      "f1_score": 1.0,
+      "net_savings": 4250.0,
       "kpi_compliant": true
     },
     {

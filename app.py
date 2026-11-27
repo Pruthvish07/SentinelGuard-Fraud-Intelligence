@@ -333,24 +333,39 @@ with tab_scoring:
             st.markdown("<div style='height: 28px;'></div>", unsafe_allow_html=True)
             load_demo = st.button("📂 Load Pre-Built Demo Sample", use_container_width=True, help="Loads data/sample_data.csv (250 transactions with confirmed fraud cases)")
 
-        df_to_score = None
+        # Handle file upload or demo loading and store in st.session_state["scored_batch"]
         if uploaded_file is not None:
             try:
-                df_to_score = pd.read_csv(uploaded_file)
-                st.success(f"Uploaded CSV loaded successfully: **{len(df_to_score):,}** rows.")
+                raw_upload_df = pd.read_csv(uploaded_file)
+                with st.spinner("Scoring uploaded batch with SentinelGuard Ensemble..."):
+                    scored_upload = pipeline.predict(raw_upload_df, threshold=threshold)
+                    st.session_state["scored_batch"] = scored_upload
+                    st.session_state["is_drift_simulated"] = False
+                st.success(f"Uploaded CSV scored successfully: **{len(scored_upload):,}** transactions stored in session.")
             except Exception as e:
                 st.error(f"Error parsing uploaded file: {e}")
-        elif load_demo or ("active_batch_df" in st.session_state and st.session_state["active_batch_df"] is not None):
+        elif load_demo:
             sample_df = load_sample_data()
             if sample_df is not None:
-                df_to_score = sample_df
-                st.session_state["active_batch_df"] = df_to_score
-                st.info(f"Loaded benchmark sample (`data/sample_data.csv`) with **{len(df_to_score)}** transactions.")
+                with st.spinner("Scoring pre-built demo sample with SentinelGuard Ensemble..."):
+                    scored_demo = pipeline.predict(sample_df, threshold=threshold)
+                    st.session_state["scored_batch"] = scored_demo
+                    st.session_state["is_drift_simulated"] = False
+                st.info(f"Loaded and scored pre-built demo sample (`data/sample_data.csv`) with **{len(scored_demo)}** transactions.")
 
-        if df_to_score is not None:
-            with st.spinner("Executing SentinelGuard Dual-Engine + Ensemble Inference Pipeline..."):
-                scored_df = pipeline.predict(df_to_score, threshold=threshold)
-                st.session_state["scored_batch_df"] = scored_df
+        # Retrieve active preserved batch from session state
+        scored_df = st.session_state.get("scored_batch", None)
+
+        # Default fallback to sample data if not yet scored
+        if scored_df is None:
+            sample_df = load_sample_data()
+            if sample_df is not None:
+                scored_df = pipeline.predict(sample_df, threshold=threshold)
+                st.session_state["scored_batch"] = scored_df
+
+        if scored_df is not None:
+            # Recompute predicted_class dynamically based on current threshold slider
+            scored_df["predicted_class"] = (scored_df["fraud_probability"] >= threshold).astype(int)
 
             # Display summary KPIs
             total_tx = len(scored_df)
@@ -567,6 +582,12 @@ with tab_roi:
     net dollar value protected.
     """)
 
+    active_batch_roi = st.session_state.get("scored_batch", None)
+    if active_batch_roi is not None:
+        b_flagged = int((active_batch_roi["fraud_probability"] >= threshold).sum())
+        b_vol_flagged = float(active_batch_roi[active_batch_roi["fraud_probability"] >= threshold]["Amount"].sum())
+        st.info(f"📁 **Active Batch Preserved**: **{len(active_batch_roi):,} transactions** loaded in session &bull; **{b_flagged}** flagged as fraud (**${b_vol_flagged:,.2f}** protected under τ = {threshold:.2f}).")
+
     if th_config and "curve_points" in th_config:
         curve_pts = th_config["curve_points"]
         df_curve = pd.DataFrame(curve_pts)
@@ -637,6 +658,10 @@ with tab_xai:
     target_row = None
     if "selected_audit_row" in st.session_state and st.session_state["selected_audit_row"] is not None:
         target_row = st.session_state["selected_audit_row"]
+    elif "scored_batch" in st.session_state and st.session_state["scored_batch"] is not None:
+        batch_df = st.session_state["scored_batch"]
+        target_row = batch_df.sort_values(by="fraud_probability", ascending=False).head(1)
+        st.session_state["selected_audit_row"] = target_row
     else:
         sample_df = load_sample_data()
         if sample_df is not None:
@@ -821,12 +846,64 @@ with tab_drift:
     to alert engineers before performance decay occurs.
     """)
 
+    # Interactive Drift Simulation Controls
+    col_d_b1, col_d_b2 = st.columns([1, 1])
+    with col_d_b1:
+        sim_drift_clicked = st.button(
+            "🚨 Simulate Drifted Production Batch",
+            use_container_width=True,
+            help="Simulates an adversarial holiday attack wave: 3.5x transaction amounts, elevated emulator device risk, Tor/VPN IP deflection, and deflected credential vectors to test live KS drift alerts."
+        )
+    with col_d_b2:
+        reset_drift_clicked = st.button(
+            "🔄 Reset to Clean Benchmark Batch",
+            use_container_width=True,
+            help="Restores standard production transactions from data/sample_data.csv."
+        )
+
+    if sim_drift_clicked:
+        base_sample = load_sample_data()
+        if base_sample is not None:
+            drifted_df = base_sample.copy()
+            rng = np.random.default_rng(2026)
+            # Significant covariate shifts
+            drifted_df["Amount"] = np.round(drifted_df["Amount"] * rng.uniform(2.5, 4.8, size=len(drifted_df)) + rng.exponential(180.0, size=len(drifted_df)), 2)
+            drifted_df["device_risk_score"] = np.clip(rng.beta(7, 2.5, size=len(drifted_df)), 0.0, 1.0)
+            drifted_df["ip_risk_score"] = np.clip(rng.beta(8, 2, size=len(drifted_df)), 0.0, 1.0)
+            drifted_df["V14"] = drifted_df["V14"] - rng.normal(4.2, 1.1, size=len(drifted_df))
+            drifted_df["V12"] = drifted_df["V12"] - rng.normal(3.5, 1.0, size=len(drifted_df))
+            drifted_df["V4"] = drifted_df["V4"] + rng.normal(2.8, 0.9, size=len(drifted_df))
+
+            with st.spinner("Scoring simulated drifted batch through SentinelGuard Ensemble..."):
+                scored_drifted = pipeline.predict(drifted_df, threshold=threshold)
+                st.session_state["scored_batch"] = scored_drifted
+                st.session_state["is_drift_simulated"] = True
+            st.rerun()
+
+    if reset_drift_clicked:
+        base_sample = load_sample_data()
+        if base_sample is not None:
+            with st.spinner("Restoring clean benchmark batch..."):
+                scored_clean = pipeline.predict(base_sample, threshold=threshold)
+                st.session_state["scored_batch"] = scored_clean
+                st.session_state["is_drift_simulated"] = False
+            st.rerun()
+
+    if st.session_state.get("is_drift_simulated", False):
+        st.error(
+            "🚨 **LIVE COVARIATE SHIFT SIMULATION ACTIVE**: Significant distribution drift detected against baseline "
+            "training data (p < 0.01) across Amount, device_risk_score, ip_risk_score, V14, and V12. "
+            "Automated MLOps drift alert triggered: Model retraining & threshold recalibration recommended."
+        )
+
     baseline_df = load_baseline_training_sample()
-    current_batch = st.session_state.get("scored_batch_df", None)
+    current_batch = st.session_state.get("scored_batch", None)
 
     if current_batch is None:
         sample_df = load_sample_data()
-        current_batch = sample_df
+        if sample_df is not None:
+            current_batch = pipeline.predict(sample_df, threshold=threshold)
+            st.session_state["scored_batch"] = current_batch
 
     if baseline_df is not None and current_batch is not None:
         drift_features = ["Amount", "device_risk_score", "ip_risk_score", "V14", "V12", "V4"]

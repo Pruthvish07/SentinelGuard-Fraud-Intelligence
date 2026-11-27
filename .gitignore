@@ -10,10 +10,10 @@ data/*.csv
 data/*.parquet
 data/*.zip
 !data/sample_data.csv
-models/*.pt
+
 models/*.pth
 models/*.h5
-models/*.pkl
+
 models/*.joblib
 .matplotlib/
 

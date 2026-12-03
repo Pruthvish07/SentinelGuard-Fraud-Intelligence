@@ -1,5 +1,9 @@
 # 🛡️ SentinelGuard: Production FinTech Fraud Intelligence & MLOps Platform
 
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Interactive_App-Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://sentinelguard-fraud.streamlit.app)
+
+> **🌐 Live Cloud Deployment:** **[https://sentinelguard-fraud.streamlit.app](https://sentinelguard-fraud.streamlit.app)**
+
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.165-009688?style=flat-square&logo=fastapi&logoColor=white)](http://localhost:8000/docs)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.67-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](http://localhost:8501)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.15-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -233,7 +237,7 @@ graph LR
     User["Cardholder / Payment Gateway"] -->|HTTP REST POST /predict| EC2["Amazon EC2 (t2.micro / t3.small)<br/>Ubuntu 22.04 LTS"]
     EC2 -->|Container Port 8000| FastAPICtr["Docker: FastAPI Service"]
     EC2 -->|Container Port 8501| StreamlitCtr["Docker: Streamlit Portal"]
-    S3["Amazon S3 Bucket<br/>s3://sentinelguard-model-registry/"] -->|aws s3 sync (Model Artifacts)| EC2
+    S3["Amazon S3 Bucket<br/>s3://sentinelguard-model-registry/"] -->|["aws s3 sync (Model Artifacts)"]| EC2
 ```
 
 ### Step 1: Provision an Amazon EC2 Instance (Free Tier)

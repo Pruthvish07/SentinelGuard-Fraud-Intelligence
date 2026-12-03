@@ -4,6 +4,8 @@
 
 > **🌐 Live Cloud Deployment:** **[https://sentinelguard-fraud.streamlit.app](https://sentinelguard-fraud.streamlit.app)**
 
+Note: Hosted on Streamlit Community Cloud free tier—if an app has hibernated due to inactivity, click "Yes, get this app back up!" and wait ~30 seconds for the container to boot.
+
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.165-009688?style=flat-square&logo=fastapi&logoColor=white)](http://localhost:8000/docs)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.67-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](http://localhost:8501)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.15-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
